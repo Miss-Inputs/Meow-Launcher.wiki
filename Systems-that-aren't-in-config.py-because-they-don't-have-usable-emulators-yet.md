@@ -5,7 +5,7 @@ So what makes an emulator usable?
 4. Can put ROMs anywhere you like, even on a network drive. Doesn't count if the emulator just copies them into some other directory.
 5. Can name ROMs anything you want (in accordance with the filesystem's restrictions).
 6. Can store save files anywhere you like, where the emulated system has save files. At the very least, can choose the directory to store those save files into, and the emulator can organize the contents of that folder how it wants.
-7. Must do all these things on Linux, because that's what system I use, and what Crappy Game Launcher targets.
+7. Must do all these things on Linux, because that's what system I use, and what Crappy Game Launcher targets. On 64-bit as well.
 
 Probably forgetting some others.
 

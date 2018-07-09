@@ -27,6 +27,7 @@ Assuming MAME for all of these unless I know of any other notable emulator which
 	- V.Smile (vsmile): V.Smile Baby (vsmileb) and V.Smile Pro (vsmilpro) don't work either
 	- Wii U: Decaf might actually work fine, but because it requires OpenGL 4.5, for my purposes it doesn't
 	- ZAPit GameWave: Not even skeleton driver
+
 ### Not gonna work yet (emulation exists but is bad):
 	- 1292 APVS / Interton VC 4000 / Voltmace Database / Video Computer H-21: Graphics are corrupted, bleh; NonMAME claims MAME is best
 	- Atari XEGS (xegs): See rambling in autodetect_a800_region, MAME will only recognize cart type 12 (32KB) which isn't right and in case it wasn't obvious enough how much of a problem this is, some Atari 8-bit carts that are in the XEGS software list won't even run in XEGS; other Atari 8-bit emulators have usability issues
@@ -41,7 +42,8 @@ Assuming MAME for all of these unless I know of any other notable emulator which
 	- RCA Studio 2 (studio2): MAME runs the built in games but no homebrew stuff which is the only interesting usage of the system really; NonMAME claims MAME is best
 	- Super Acan (supracan): No sound in MAME, doesn't emulate the select button either whatever that does
 	- Uzebox (uzebox): Runs at 50% speed, which is kind of a shame as it seems kinda cool otherwise
-Not gonna work yet (lack of usable emulator):
+
+### Not gonna work yet (lack of usable emulator):
 	- DOS (at586): DOSBox and DOSBox-X have terrible fullscreen, which sucks, there's an SDL2 build which works there but it has bad joystick emulation (no good at all if software doesn't recognize an emulated joystick, would rather use gamepad to emulate keyboard); running it via any kind of LLE (PCem, MAME, etc) would require virtual disk images and other annoyances
 	- Cybiko, Cybiko Extreme (cybikov1/cybikov2, cybikoxt): Quickload slot doesn't actually quickload things, seemingly have to set it up each time; NonMAME claims MAME is best
 	- Jaguar (jaguar jaguarcd): MAME doesn't work yet; Virtual Jaguar doesn't work with gamepads and has fullscreen issues and hasn't been updated in years and crashed when I tried to run Doom and to hell with any other games

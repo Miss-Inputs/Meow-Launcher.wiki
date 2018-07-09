@@ -42,7 +42,7 @@ Again, applications can have subgenres too.
 Perhaps I should make this an array so you can go as deep into classification as you want? Ehhh... maybe.
 
 ## X-NSFW
-Society does not deem this game acceptable for minors. Basically stuff where nudity is a primary focus.
+Boolean; if true, society does not deem this game acceptable for minors. Basically stuff where nudity is a primary focus.
 
 I suppose this is a bit subjective, since varying levels of nudity are differently accepted across cultures. Oh well.
 

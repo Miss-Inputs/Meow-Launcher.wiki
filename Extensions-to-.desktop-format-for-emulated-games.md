@@ -1,14 +1,16 @@
 Well, perhaps they could be for native games too! Anyway, here's what I got. It's unofficial of course, and I'm pretty sure it won't catch on. But this is what Crappy Game Launcher uses.
 
-##X-Platform
+# Extensions across all emulated platforms
+
+## X-Platform
 What platform is being emulated here: NES, GBA, Arcade, etc. For systems in MAME which aren't arcade games, this shouldn't be "Arcade", and should be "Computer" or "Handheld" or "Cash Counter" or whatever it is instead.
 
-##X-Categories
+## X-Categories
 Games, Applications, etc.
 
 This is basically just based off how TOSEC and Redump organize things. I have some reason for not liking the .desktop specification's "Category" thing that already exists, but I forgot what it was exactly. I'll probably remember if I tried it again.
 
-##X-Filename-Tags
+## X-Filename-Tags
 Array separated by colons. Things that go at the end of the filename in brackets, such as `(USA, Europe)`, `(Rev A)`, `(unencrypted)` etc. Normally you would want to remove these from the "Name" field unless you have to not do that, therefore: `Pokemon - LeafGreen Version (USA, Europe) (Rev 1)` becomes display name = `Pokemon - LeafGreen Version` and filename tags = `(USA, Europe);(Rev 1)`
 
 This can be used for disambiguation, so an implementation (I'm just trying to sound fancy actually, just something that reads these .desktop files) can then use this to tell different versions apart, so if there's only one version of Cool Game then it just remains as "Cool Game", but if the user has both "Cool Game (Rev 1)" and "Cool Game (Rev 2)" then "(Rev 1)" and "(Rev 2)" are appended to those names so you can tell them apart.
@@ -19,55 +21,55 @@ Not sure if I want to take out the actual brackets at this point, but at the mom
 
 In the case of a filename not existing or being relevant, this is also used with other things that have things in brackets, for example the full name of a MAME romset.
 
-##X-Extension
-Original file extension, should have dot in front and be lowercase. This should _not_ be ".zip" if the file was zipped etc, this should be whatever's inside that zip.
+## X-Extension
+Original file extension, should have dot in front and be lowercase. This should _not_ be ".zip" if the file was zipped etc, this should be whatever's inside that zip. If there was no extension (arcade game or perhaps it was inside an emulated filesystem, etc) then this should be left out.
 
-##X-Emulation-Status
+## X-Emulation-Status
 Status of emulation (in the emulator that launches this game). 
 
 I haven't thought of consistent wording for the value of this yet. Right now it just takes "good" "imperfect" "preliminary" from MAME XML.
 
-##X-Genre
-Self explanatory, but the wording is not self explanatory, because defining consistent wording for genres would be next to impossible, 
+## X-Genre
+Self explanatory, but the wording is not self explanatory, because defining consistent wording for genres would be next to impossible, so I'd consider this to just be a free for all.
 
 Note that it's fine for an application (should you choose to launch applications as well as games with this), not just a game, to have a genre. Text Editor is a genre of application, for example. Perhaps "Game Launcher" is Crappy Game Launcher's genre.
 
-##X-Subgenre
+## X-Subgenre
 Also self explanatory. Well, don't include the genre, that is to say, don't have a genre of "Platform" and then a subgenre of "Platform - 2D" or "2D Platform", the subgenre is just "2D" in that case.
 
 Again, applications can have subgenres too.
 
 Perhaps I should make this an array so you can go as deep into classification as you want? Ehhh... maybe.
 
-##X-NSFW
+## X-NSFW
 Society does not deem this game acceptable for minors. Basically stuff where nudity is a primary focus.
 
 I suppose this is a bit subjective, since varying levels of nudity are differently accepted across cultures. Oh well.
 
-##X-Languages
+## X-Languages
 Languages that this game has, separated by colons if there's more than one. The full name, not the abbreviated language code or anything like that.
 
 Right now, this is the English name of the language instead of that language's native name for itself (e.g. German instead of Deutsch), which I don't really agree with, but it's how languages.ini stores the languages for arcade games so I'd need to do some kind of search and replace there.
 
-##X-Year
+## X-Year
 Year that this game was released in. Could have ? or x in it if applicable (ideally should be the former to be consistent, because 19?2 or 200? makes sense for a game with an only partially known year, but 2000x doesn't make sense for a game that is _probably_ from 2000 but might not be).
 
 Hmm... maybe I should have X-Month and X-Day. But that information is less accessible.
 
-##X-Author
+## X-Author
 Company, or perhaps individual, that made the game. Hmm. Not sure if I should consider the developer or publisher to be the author if those are different.
 
-#Mostly pointless extensions that don't really need to be there, unless you like sorting things into lots of folders:
-##X-main-cpu
+# Mostly pointless extensions that don't really need to be there, unless you like sorting things into lots of folders:
+## X-Main-CPU
 For arcade games (and other systems emulated by arcade emulators), the primary CPU used in this arcade's game. I suppose for not arcade games, you could put the CPU of the console the game runs on. If you really wanted.
 
-##X-main-input
+## X-Main-Input
 Original input method of the game: "Dial", "Paddle", "Lightgun", etc.
 
 "Normal" is preferred over what MAME calls "joy": That is to say, just normal games which just have a directional input and buttons, which therefore maps sensibly to any modern control method for an emulator.
 
-##X-source-file
-MAME source file.
+## X-Source-File
+MAME source file (without extension).
 
-##X-family
+## X-Family
 MAME parent/clone family: e.g. pacman and puckman are both in the puckman family.

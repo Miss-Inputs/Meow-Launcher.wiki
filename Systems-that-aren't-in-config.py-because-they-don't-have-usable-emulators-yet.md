@@ -27,7 +27,7 @@ Assuming MAME for all of these unless I know of any other notable emulator which
 	- V.Smile (vsmile): V.Smile Baby (vsmileb) and V.Smile Pro (vsmilpro) don't work either
 	- Wii U: Decaf might actually work fine, but because it requires OpenGL 4.5, for my purposes it doesn't
 	- ZAPit GameWave: Not even skeleton driver
-Not gonna work yet (emulation exists but is bad):
+### Not gonna work yet (emulation exists but is bad):
 	- 1292 APVS / Interton VC 4000 / Voltmace Database / Video Computer H-21: Graphics are corrupted, bleh; NonMAME claims MAME is best
 	- Atari XEGS (xegs): See rambling in autodetect_a800_region, MAME will only recognize cart type 12 (32KB) which isn't right and in case it wasn't obvious enough how much of a problem this is, some Atari 8-bit carts that are in the XEGS software list won't even run in XEGS; other Atari 8-bit emulators have usability issues
 	- Dreamcast (dcjp dc dceu): MAME driver doesn't run at full speed here so I didn't get around to seeing if it works with everything (probably does not); Reicast is pretty much the only other option for Linux and isn't usable yet
@@ -47,7 +47,8 @@ Not gonna work yet (lack of usable emulator):
 	- Jaguar (jaguar jaguarcd): MAME doesn't work yet; Virtual Jaguar doesn't work with gamepads and has fullscreen issues and hasn't been updated in years and crashed when I tried to run Doom and to hell with any other games
 	- J2ME (noki3410 noki7110): freej2me doesn't boot all the things yet (I might try it again because I forgot what exactly was wrong with it). All MAME mobile phone drivers are skeletons, though maybe some devices that support J2ME might be usable for this purpose one day
 	- Mac PPC (pmac6100): SheepShaver requires root access or opening security hole, and also has same issues as Mac 68K (at least it's compatible with everything, except Mac Plus-era stuff and 3D stuff). MAME driver is skeleton. Not sure about QEMU actually, should try that
-Not gonna work yet (usability issues):
+
+### Not gonna work yet (usability issues):
 	- 64DD (n64dd): Almost! See https://github.com/mupen64plus/mupen64plus-ui-console readme, there's just usability issues that mean you need to pass a cartridge with the same features that you want out of the disk and I don't wanna. MAME N64 driver is known for not running at full speed on any reasonable computer
 	- e-Reader: Almost! VBA-M supports this, but doesn't support loading save files (or even actual dotcode files) from the command line, limiting its use here
 	- Flash: Available "emulators" have poor compatibility with games; standalone player by Adobe sucks / can't be made fullscreen via command line, can't use gamepads since it's not really meant for that. No modern enough PCs are emulated usably enough to be able to create a Windows/(probably not Linux) install that just runs Flash with a specified game
@@ -59,11 +60,11 @@ Not gonna work yet (usability issues):
 	- Super Casette Vision (scv/scv_pal): Only supports RAM-enhanced games (e.g. Pole Position II) via software list. If it ever works to my liking, can assume Japanese system (scv) rather than bothering with region detection (because they seem to all be Japanese carts even in Europe, except a Super Soccer cart which is dubious and might just be an alt version and it can piss off because the Japanese cart is in English anyway? Actually, according to TOSEC, all games have English text so that's cool)
 	- ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
 
-May work yet but I'm confused:
+### May work yet but I'm confused:
 	- Benessee Pocket Challenge v2: Can run this by forcing Mednafen wswan module, but I don't understand the software; no MAME driver though wswan would work there too I suppose
 	- VTech Creativision (crvision wizzard): Can't seem to start any game whatsoever; NonMAME claims MAME is best
 
-Maybe:
+### Maybe:
 	- Apple IIgs (apple2gs): Almost works, but too much stuff doesn't work, need to figure out if MAME is the issue or the dumps are. Otherwise, the floppy disks auto-boot, which is nice. There's something in MAME git about fixing a bug so wait until next MAME release (you don't want to upgrade to a git build yourself); NonMAME claims MAME is best
 	- FM-7: Same here with the stuff not working and am I just doing something wrong? Probably
 	- ColecoVision Adam (adam): Could do tapes, since they just load automatically (cool!)? Still a lot of waiting though, but yeah, you would in real life too. Also, I don't think I should bother using the Adam for Coleco games, though it seems to make zero difference; NonMAME claims MAME is best

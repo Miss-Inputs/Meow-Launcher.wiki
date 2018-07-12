@@ -28,16 +28,15 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 	- FM Towns Marty (fmtmarty): Almost!! MAME has broken graphics for almost everything, no other emulators really known. Could use the FM Towns Not-Marty driver, which does still autoboot CDs, but then I have to potentially deal with the OS and aaaa; NonMAME claims MAME is best for FM Towns Marty (not the computer though)
 	- GP32 (gp32): No sound, runs at like 20% speed
 	- Hartung Game Master (gmaster): No sound
-	- IBM PCjr (ibmpcjr): Joystick support 🅱roke in MAME. For not carts counts as DOS, although DOSBox-X can emulate PCjr carts (and PC booters) as well, but then it has usability problems at the moment
+	- IBM PCjr (ibmpcjr): Joystick support 🅱roke in MAME and PCem too, seemingly. For not carts counts as DOS, although DOSBox-X can emulate PCjr carts (and PC booters) as well, but then it has usability problems (fullscreen) at the moment
 	- Magnavox Odyssey2, Philips G7400 (odyssey2 g7400): MAME has broken graphics, O2EM is clunky and doesn't really work; NonMAME claims MAME is best
-	- PC booter: See IBM PCjr; can't just run this on an emulated modern system as the games would run too fast. Ideally wait for DOSBox to become good
+	- PC booter: See IBM PCjr; can't just run this on an emulated modern system (e.g. using VirtualBox) as the games would run too fast, so needs PCem or MAME... am I doing something wrong, given stuff has the same joystick problem? Ideally wait for DOSBox to become good
 	- PC-88 (pc8801): Too many various issues with various games
 	- RCA Studio 2 (studio2): MAME runs the built in games but no homebrew stuff which is the only interesting usage of the system really; NonMAME claims MAME is best
 	- Super Acan (supracan): No sound in MAME, doesn't emulate the select button either whatever that does
 	- Uzebox (uzebox): Runs at 50% speed, which is kind of a shame as it seems kinda cool otherwise
 
 ### Not gonna work yet (lack of usable emulator):
-	- DOS (at586): DOSBox and DOSBox-X have terrible fullscreen, which sucks, there's an SDL2 build which works there but it has bad joystick emulation (no good at all if software doesn't recognize an emulated joystick, would rather use gamepad to emulate keyboard); running it via any kind of LLE (PCem, MAME, etc) would require virtual disk images and other annoyances
 	- Cybiko, Cybiko Extreme (cybikov1/cybikov2, cybikoxt): Quickload slot doesn't actually quickload things, seemingly have to set it up each time; NonMAME claims MAME is best
 	- Jaguar (jaguar jaguarcd): MAME doesn't work yet; Virtual Jaguar doesn't work with gamepads and has fullscreen issues and hasn't been updated in years and crashed when I tried to run Doom and to hell with any other games
 	- J2ME (noki3410 noki7110): freej2me doesn't boot all the things yet (I might try it again because I forgot what exactly was wrong with it). All MAME mobile phone drivers are skeletons, though maybe some devices that support J2ME might be usable for this purpose one day

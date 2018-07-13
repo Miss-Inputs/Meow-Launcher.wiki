@@ -2,6 +2,10 @@ Assuming MAME for all of these unless I know of any other notable emulator which
 
 Remember, this isn't to bash the hard work put in by developers of various emulators that aren't quite there yet or anything like that, it's just that they won't do for my evil purposes purposes. Yet. I like to believe that one day, every single system will be emulated perfectly.
 
+### Because I'm an idiot/lazy (see emulator_info.py comments):
+- Doom
+- Sufami Turbo
+- Satellaview
 
 ### Not gonna work yet (lack of working emulator for Linux):
 	- 3DO (3do 3do_pal): 4DO doesn't even run well under Wine, under libretro it might work fine but then I'd have to use libretro and I don't wanna; also it's outdated; Phoenix Emu doesn't actually let you launch things from command line (and is non-free and therefore evil)

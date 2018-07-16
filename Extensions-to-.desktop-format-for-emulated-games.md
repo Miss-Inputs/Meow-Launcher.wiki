@@ -71,7 +71,11 @@ Original input method of the game: "Dial", "Paddle", "Lightgun", etc.
 TODO: Rework this to have multiple input methods, if that's relevant.
 
 ## X-Save-Type
-Method game uses for saving, or "None".
+Method game uses for saving, or "Nothing":
+- "Cart" is used to refer to battery, flash memory, or anything that's just inside the cart.
+- "Memory Card" refers to a device inserted into a system or controller specifically to save stuff.
+- "Floppy" means it saves to a floppy disk, whether that be the original media, or some other disk it comes with.
+- "Internal" saves to storage inside the system itself. Most computer games (except really old ones) would count as this.
 
 # For individual platforms
 ## Arcade (or other platforms emulated as MAME machines)

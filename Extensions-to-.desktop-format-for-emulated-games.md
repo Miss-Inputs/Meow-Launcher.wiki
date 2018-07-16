@@ -64,11 +64,13 @@ Company, or perhaps individual, that made the game. Hmm. Not sure if I should co
 For arcade games (and other systems emulated by arcade emulators), the primary CPU used in this arcade's game. I suppose for not arcade games, you could put the CPU of the console the game runs on. If you really wanted.
 
 ## X-Input-Method
-Original input method of the game: "Dial", "Paddle", "Lightgun", etc.
+Original input method of the game: "Dial", "Paddle", "Light Gun", etc.
 
 "Normal" is preferred over what MAME calls "joy": That is to say, just normal games which just have a directional input and buttons, which therefore maps sensibly to any modern control method for an emulator.
 
 TODO: Rework this to have multiple input methods, if that's relevant.
+
+Maybe I should make this a enum? Just say 'Custom' for weird edge cases? Hmm
 
 ## X-Save-Type
 Method game uses for saving:

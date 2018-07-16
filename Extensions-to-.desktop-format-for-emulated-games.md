@@ -71,7 +71,8 @@ Original input method of the game: "Dial", "Paddle", "Lightgun", etc.
 TODO: Rework this to have multiple input methods, if that's relevant.
 
 ## X-Save-Type
-Method game uses for saving, or "Nothing":
+Method game uses for saving:
+- "Nothing" means the game has no save features at all, or some bullshit form of saving like passwords that don't count.
 - "Cart" is used to refer to battery, flash memory, or anything that's just inside the cart.
 - "Memory Card" refers to a device inserted into a system or controller specifically to save stuff.
 - "Floppy" means it saves to a floppy disk, whether that be the original media, or some other disk it comes with.
@@ -85,3 +86,25 @@ MAME source file (without extension).
 
 ### X-Family
 MAME parent/clone family: e.g. pacman and puckman are both in the puckman family.
+
+## Mac
+
+### X-Notes
+See ComputerGameDB notes field. I'm too lazy to type things.
+
+### X-Compatibility-Notes
+See compat_notes field.
+
+### X-Requires-CD
+Boolean, see requires_cd, though it should be self explanatory I guess.
+
+## Game Boy
+
+### X-SGB-Enhanced
+Game is Super Game Boy enhanced.
+
+### X-Mapper
+Mapper name. Should really only be used internally (to detect if a given emulator can launch something or not), but eh, whatever. I'm not your mum.
+
+### X-Nintendo-Logo-Valid
+Game contains valid Nintendo logo. Should only really be used internally (to detect if emulator should avoid using a BIOS that'll stop you playing a game with an invalid logo).

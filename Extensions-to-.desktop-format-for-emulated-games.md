@@ -108,3 +108,8 @@ Mapper name. Should really only be used internally (to detect if a given emulato
 
 ### X-Nintendo-Logo-Valid
 Game contains valid Nintendo logo. Should only really be used internally (to detect if emulator should avoid using a BIOS that'll stop you playing a game with an invalid logo).
+
+## Various systems
+
+### X-Force-Feedback
+Game rumbles or something like that.

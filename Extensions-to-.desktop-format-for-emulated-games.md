@@ -70,8 +70,14 @@ Original input method of the game: "Dial", "Paddle", "Lightgun", etc.
 
 TODO: Rework this to have multiple input methods, if that's relevant.
 
-## X-Source-File
+## X-Save-Type
+Method game uses for saving, or "None".
+
+# For individual platforms
+## Arcade (or other platforms emulated as MAME machines)
+
+### X-Source-File
 MAME source file (without extension).
 
-## X-Family
+### X-Family
 MAME parent/clone family: e.g. pacman and puckman are both in the puckman family.

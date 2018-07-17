@@ -74,6 +74,9 @@ Game's video output resolution formatted as "WIDTHxHEIGHT", e.g. "640x480". If i
 ## X-Refresh-Rate
 Game's video output refresh rate, e.g. "60 Hz". If it has more than two screens, separate them by " + ", e.g. "60Hz + 50Hz".
 
+## X-Aspect-Ratio
+Game's aspect ratio formatted as W:H and reduced to the lowest common denomiambmammabllah, e.g. "4:3", "16:9". If it has more than two screens, separate them by " + ", e.g. "4:3 + 4:3".
+
 ## X-Number-of-Screens
 Should be self explanatory.
 

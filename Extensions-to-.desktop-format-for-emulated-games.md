@@ -25,9 +25,11 @@ In the case of a filename not existing or being relevant, this is also used with
 Original file extension, should have dot in front and be lowercase. This should _not_ be ".zip" if the file was zipped etc, this should be whatever's inside that zip. If there was no extension (arcade game or perhaps it was inside an emulated filesystem, etc) then this should be left out.
 
 ## X-Emulation-Status
-Status of emulation (in the emulator that launches this game). 
+Status of emulation (in the emulator that launches this game).
 
-I haven't thought of consistent wording for the value of this yet. Right now it just takes "good" "imperfect" "preliminary" from MAME XML.
+Can be Good, Imperfect, or Broken.
+
+You probably want to get this from some existing compatibility database.
 
 ## X-Genre
 Self explanatory, but the wording is not self explanatory, because defining consistent wording for genres would be next to impossible, so I'd consider this to just be a free for all.

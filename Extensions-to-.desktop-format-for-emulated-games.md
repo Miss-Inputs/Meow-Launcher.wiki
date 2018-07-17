@@ -72,6 +72,8 @@ TODO: Rework this to have multiple input methods, if that's relevant.
 
 Maybe I should make this a enum? Just say 'Custom' for weird edge cases? Hmm
 
+First, I need to figure out the difference between what MAME calls "dial" and what it calls "paddle". I must admit, I don't get it.
+
 ## X-Save-Type
 Method game uses for saving:
 - "Nothing" means the game has no save features at all, or some bullshit form of saving like passwords that don't count.
@@ -100,6 +102,16 @@ See compat_notes field.
 ### X-Requires-CD
 Boolean, see requires_cd, though it should be self explanatory I guess.
 
+## Atari 7800
+
+### X-Headered
+Boolean: ROM has A7800 header. Most emulators seem to require this. Should only really be used internally for command line building and stuff, though.
+
+### X-Invalid-TV-Type
+Boolean: ROM is headered, but has invalid TV type byte in header. Also should only really be used internally.
+
+Hmm... maybe I should just add TVSystem.Invalid to TVSystem enum?
+
 ## Game Boy
 
 ### X-SGB-Enhanced
@@ -111,7 +123,34 @@ Mapper name. Should really only be used internally (to detect if a given emulato
 ### X-Nintendo-Logo-Valid
 Game contains valid Nintendo logo. Should only really be used internally (to detect if emulator should avoid using a BIOS that'll stop you playing a game with an invalid logo).
 
+## Atari 8-bit
+
+### X-Headered
+Boolean: Cartridge has CART header. Should only be used internally.
+
+### X-Cart-Type
+Cart type from CART header, currently just numeric.
+
+### X-Slot
+For carts: "Left" or "Right" according to which slot it goes in. Should only be used internally.
+
+## Commodore 64
+
+### X-Headered
+Boolean: Cartridge has CCS64 header. Should only be used internally.
+
+### X-Cart-Type
+Cart type from CCS64 header, currently just numeric.
+
+## Megadrive/Genesis, 32X
+
+### X-Uses-6-Button-Controller
+Boolean: Game supports 6 button controller peripheral.
+
 ## Various systems
 
 ### X-Force-Feedback
 Game rumbles or something like that.
+
+### X-Product-Code
+Product code/serial/whatever you like to call it. Shouldn't be added if it's invalid (or blank due to being homebrew etc).

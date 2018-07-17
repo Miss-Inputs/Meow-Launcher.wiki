@@ -93,9 +93,6 @@ MAME parent/clone family: e.g. pacman and puckman are both in the puckman family
 
 ## Mac
 
-### X-Notes
-See ComputerGameDB notes field. I'm too lazy to type things.
-
 ### X-Compatibility-Notes
 See compat_notes field.
 
@@ -147,7 +144,21 @@ Cart type from CCS64 header, currently just numeric.
 ### X-Uses-6-Button-Controller
 Boolean: Game supports 6 button controller peripheral.
 
+## Atari 2600
+
+### X-Uses-Genesis-Controller
+Boolean: Game uses Sega Genesis controller.
+
+### X-Uses-Boostergrip-Controller
+Boolean: Game uses Boostergrip controller.
+
+### X-Uses-Kid-Vid
+Boolean: Game uses that Kid Vid casette thing.
+
 ## Various systems
+
+### X-Notes
+Whatever isn't covered in the other fields that needs to be said.
 
 ### X-Force-Feedback
 Game rumbles or something like that.

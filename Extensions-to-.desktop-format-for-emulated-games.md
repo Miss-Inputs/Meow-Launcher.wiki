@@ -155,6 +155,13 @@ Boolean: Game uses Boostergrip controller.
 ### X-Uses-Kid-Vid
 Boolean: Game uses that Kid Vid casette thing.
 
+## DS
+
+### X-DSi-Enhanced
+Game is DSi enhanced.
+
+Currently, just saying platform = DSi for DSi-exclusive games... maybe I should make this a tristate thing.
+
 ## Various systems
 
 ### X-Notes

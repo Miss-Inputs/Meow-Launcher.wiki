@@ -65,6 +65,18 @@ Company, or perhaps individual, that made the game. Hmm. Not sure if I should co
 ## X-Main-CPU
 For arcade games (and other systems emulated by arcade emulators), the primary CPU used in this arcade's game. I suppose for not arcade games, you could put the CPU of the console the game runs on. If you really wanted.
 
+## X-Clock-Speed
+Clock speed of main CPU, formatted with SI prefixes and whatnot rather than just being a big number.
+
+## X-Screen-Resolution
+Game's video output resolution formatted as "WIDTHxHEIGHT", e.g. "640x480". If it has more than two screens, separate them by " + ", e.g. "320x240 + 640x480". If it's not a raster display and hence resolution is irrelevant, use whatever type the display is instead, e.g. "Vector", or "Vector + 320x240" if you for some reason had both a vector and raster display
+
+## X-Refresh-Rate
+Game's video output refresh rate, e.g. "60 Hz". If it has more than two screens, separate them by " + ", e.g. "60Hz + 50Hz".
+
+## X-Number-of-Screens
+Should be self explanatory.
+
 ## X-Input-Method
 Original input method of the game: "Dial", "Paddle", "Light Gun", etc.
 

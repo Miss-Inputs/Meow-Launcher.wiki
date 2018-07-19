@@ -179,6 +179,14 @@ Game is DSi enhanced.
 
 Currently, just saying platform = DSi for DSi-exclusive games... maybe I should make this a tristate thing.
 
+## SNES
+
+### X-Expansion-Chip
+Expansion chip used, except with an underscore instead of hyphen due to technical restraints (I should fix that), e.g.: DSP_1, SuperFX, etc
+
+### X-Mapper
+LoROM, HiROM, etc
+
 ## Various systems
 
 ### X-Notes

@@ -10,6 +10,10 @@ In order to be considered for this project, an emulator must do the following th
 
 Probably forgetting some others.
 
+If there is a reasonable workaround to make an emulator that does not meet all these work as though it does, then it should be used.
+
+5 isn't necessarily applicable to everything, I suppose.
+
 Note that this isn't to bash the hard work put in by developers of emulators that don't meet these requirements or anything like that, it's just that they won't do for this project's purposes. Yet.
 
 It is the mission of this project to apply these "commandments" to every system imaginable, by any means necessary.

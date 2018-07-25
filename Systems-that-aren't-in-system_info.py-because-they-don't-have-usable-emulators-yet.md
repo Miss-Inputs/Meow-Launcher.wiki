@@ -7,6 +7,8 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 ### Because I'm an idiot/lazy (see emulator_info.py comments):
 - Doom
 
+## Issues with current emulation last time I checked
+
 ### Not gonna work yet (lack of working emulator for Linux):
 - 3DO (3do 3do_pal): 4DO doesn't even run well under Wine, under libretro it might work fine but then I'd have to use libretro and I don't wanna; also it's outdated; Phoenix Emu doesn't actually let you launch things from command line (and is non-free and therefore evil)
 - Bandai Playdia: Not even a skeleton MAME driver
@@ -25,7 +27,7 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 - Wii U: Decaf might actually work fine, but because it requires OpenGL 4.5, for my purposes it doesn't
 - ZAPit GameWave: Not even skeleton driver, and unlikely that anyone would give a damn
 
-### Not gonna work yet (emulation exists but is bad):
+### Not gonna work yet (emulation exists but is bad or perhaps that's a bit harsh and I should say "not quite there yet"):
 - 1292 APVS / Interton VC 4000 / Voltmace Database / Video Computer H-21 (1292apvs vc4000 database h21): Graphics are corrupted, bleh; NonMAME claims MAME is best
 - Atari XEGS (xegs): See rambling in autodetect_a800_region, MAME will only recognize cart type 12 (32KB) which isn't right and in case it wasn't obvious enough how much of a problem this is, some Atari 8-bit carts that are in the XEGS software list won't even run in XEGS; other Atari 8-bit emulators have usability issues
 - Dreamcast (dcjp dc dceu): MAME driver doesn't run at full speed here so I didn't get around to seeing if it works with everything (probably does not); Reicast is pretty much the only other option for Linux and isn't usable yet
@@ -40,15 +42,17 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 - Super Acan (supracan): No sound in MAME, doesn't emulate the select button either whatever that does
 - Uzebox (uzebox): Runs at 50% speed, which is kind of a shame as it seems kinda cool otherwise
 
+## Issues with me being a fusspot really
+
 ### Not gonna work yet (lack of usable emulator):
 - Cybiko, Cybiko Extreme (cybikov1/cybikov2, cybikoxt): Quickload slot doesn't actually quickload things, seemingly have to set it up each time; NonMAME claims MAME is best
-- Jaguar (jaguar jaguarcd): MAME doesn't work yet; Virtual Jaguar doesn't work with gamepads and has fullscreen issues and hasn't been updated in years and crashed when I tried to run Doom and to hell with any other games
+- Jaguar (jaguar jaguarcd): MAME doesn't work yet; Virtual Jaguar doesn't work with gamepads and has fullscreen issues and hasn't been updated in years and crashed when I tried to run Doom and to hell with any other games; Phoenix Emu doesn't let you launch from the command line
 - J2ME (noki3410 noki7110): freej2me doesn't boot all the things yet (I might try it again because I forgot what exactly was wrong with it). All MAME mobile phone drivers are skeletons, though maybe some devices that support J2ME might be usable for this purpose one day
 - Mac PPC (pmac6100): SheepShaver requires root access or opening security hole, and also has same issues as Mac 68K (at least it's compatible with everything, except Mac Plus-era stuff and 3D stuff). MAME driver is skeleton. Not sure about QEMU actually, should try that
 
 ### Not gonna work yet (usability issues):
 - 64DD (n64dd): Almost! See https://github.com/mupen64plus/mupen64plus-ui-console readme, there's just usability issues that mean you need to pass a cartridge with the same features that you want out of the disk and I don't wanna. MAME N64 driver is known for not running at full speed on any reasonable computer
-- e-Reader (gba): Almost! VBA-M supports this, but doesn't support loading save files (or even actual dotcode files) from the command line, limiting its use here
+- e-Reader (gba): Almost! VBA-M supports this, but doesn't support loading save files (or even actual dotcode files) from the command line, limiting its use here; nor is there any way to automate the actual scanning from the command line or anything like that so you have to go through menus and select files and that's no fun
 - Flash: Available "emulators" have poor compatibility with games; standalone player by Adobe sucks / can't be made fullscreen via command line, can't use gamepads since it's not really meant for that. No modern enough PCs are emulated usably enough to be able to create a Windows/(probably not Linux) install that just runs Flash with a specified game
 - Mattel Aquarius (aquarius): Has carts which is nice; MAME doesn't emulate the controllers yet so that's not so nice; NonMAME claims MAME is best
 - PC-6001 (pc6001): Uses tapes, although MAME has -cart2 with .cas files which is weird? Can't get them to work, anyway; NonMAME claims MAME is best
@@ -58,6 +62,8 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 - Super Casette Vision (scv/scv_pal): Only supports RAM-enhanced games (e.g. Pole Position II) via software list. If it ever works to my liking, can assume Japanese system (scv) rather than bothering with region detection (because they seem to all be Japanese carts even in Europe, except a Super Soccer cart which is dubious and might just be an alt version and it can piss off because the Japanese cart is in English anyway? Actually, according to TOSEC, all games have English text so that's cool)
 - ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Or snapshots which just load the game instantly. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
 - ZX81: See above
+
+## Issues with the system itself being weird
 
 ### May work yet but I'm confused:
 - Benessee Pocket Challenge v2: Can run this by forcing Mednafen wswan module, but I don't understand the software; no MAME driver though wswan would work there too I suppose

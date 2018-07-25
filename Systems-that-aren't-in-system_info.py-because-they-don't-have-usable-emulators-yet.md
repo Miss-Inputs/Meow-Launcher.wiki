@@ -18,9 +18,8 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 - GameKing 3 (gamekin3)
 - Konami Picno (picno)
 - Leapster (leapster, leapstertv)
-- Microvision (microvsn): Yeah the carts count as just normal ROM files, that part's fine
+- Microvision (microvsn): Yeah the carts count as just normal ROM files, that part's fine; they don't seem to display properly though
 - N-Gage: Preliminary emulators, none are playable yet from what I know
-- PC-FX (pcfx): Doesn't seem to actually work in either Mednafen or MAME, am I doing it wrong?
 - Pippin (pippin): Games won't boot on a Mac either
 - Radio 86-RK and variants (radio86/radioram/radiorom/radio16/radio4k): MAME driver exists and boots, doesn't seem to work with actually loading and running tapes
 - V.Smile (vsmile): V.Smile Baby (vsmileb) and V.Smile Pro (vsmilpro) don't work either
@@ -58,20 +57,25 @@ TODO: Put these in system_info anyway. They don't have to have emulators yet. It
 - PC-6001 (pc6001): Uses tapes, although MAME has -cart2 with .cas files which is weird? Can't get them to work, anyway; NonMAME claims MAME is best
 - PocketStation (pockstat): Have to keep setting the date/time every time I start the MAME driver and I don't wanna; NonMAME claims MAME is best
 - Sega VMU (svmu): MAME is only emulator, makes you set the clock and such every time so it's not saving anything; also apparently it's meant to have sound but doesn't; NonMAME claims MAME is best
-- Spectravideo 3x8 (svi328/svi328n): Can emulate well via MAME, just that tapes need to be booted manually. There are some demos released as a ROM though. Also I keep forgetting if it's Spectravideo or Spectravision
 - Super Casette Vision (scv/scv_pal): Only supports RAM-enhanced games (e.g. Pole Position II) via software list. If it ever works to my liking, can assume Japanese system (scv) rather than bothering with region detection (because they seem to all be Japanese carts even in Europe, except a Super Soccer cart which is dubious and might just be an alt version and it can piss off because the Japanese cart is in English anyway? Actually, according to TOSEC, all games have English text so that's cool)
-- ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Or snapshots which just load the game instantly. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
-- ZX81: See above
 
 ## Issues with the system itself being weird
+
+### Tapes being tapes
+- Spectravideo 3x8 (svi328/svi328n): Can emulate well via MAME, just that tapes need to be booted manually. There are some demos released as a ROM though. Also I keep forgetting if it's Spectravideo or Spectravision
+- ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Or snapshots which just load the game instantly. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
+- ZX81: See above
 
 ### May work yet but I'm confused:
 - Benessee Pocket Challenge v2: Can run this by forcing Mednafen wswan module, but I don't understand the software; no MAME driver though wswan would work there too I suppose
 - VTech Creativision (crvision wizzard): Can't seem to start any game whatsoever; NonMAME claims MAME is best
 
-### Maybe:
+### Am I just a dickhead
 - Apple IIgs (apple2gs): Almost works, but too much stuff doesn't work, need to figure out if MAME is the issue or the dumps are. Otherwise, the floppy disks auto-boot, which is nice. There's something in MAME git about fixing a bug so wait until next MAME release (you don't want to upgrade to a git build yourself); NonMAME claims MAME is best
 - FM-7 (fm7): Same here with the stuff not working and am I just doing something wrong? Probably
+- PC-FX (pcfx): Doesn't seem to actually work in either Mednafen or MAME, am I doing it wrong?
+
+### Decision making hmmmmmm
 - ColecoVision Adam (adam): Could do tapes, since they just load automatically (cool!)? Still a lot of waiting though, but yeah, you would in real life too. Also, I don't think I should bother using the Adam for Coleco games, though it seems to make zero difference; NonMAME claims MAME is best
 - Quake might be better off as just an individual thing (which doesn't run on toasters) since I don't have mods or mission packs anyway?
 - Commodore PET (pet2001 cbm3032 etc): Could make this work - the cbm3032 driver seems to be compatible with everything I've tried so far, and you can use -autoboot_command "run\n" to make it actually autoboot .prg stuff from the -quik slot. The problem is that you also have to put an -autoboot_delay 3 in there to make sure the program can load first before you try to run it which seems really flaky, and also if you try and use -user cb2snd to get sound you get this constant high-pitched noise and fuck that; and what if some programs actually need a different model than CBM 3032? I'd need to figure that out

@@ -2,10 +2,10 @@ Assuming MAME for all of these unless I know of any other notable emulator which
 
 Remember, this isn't to bash the hard work put in by developers of various emulators that aren't quite there yet or anything like that, it's just that they won't do for my evil purposes purposes. Yet. I like to believe that one day, every single system will be emulated perfectly.
 
+TODO: Put these in system_info anyway. They don't have to have emulators yet. It'll be fine.
+
 ### Because I'm an idiot/lazy (see emulator_info.py comments):
 - Doom
-- Sufami Turbo
-- Satellaview
 
 ### Not gonna work yet (lack of working emulator for Linux):
 - 3DO (3do 3do_pal): 4DO doesn't even run well under Wine, under libretro it might work fine but then I'd have to use libretro and I don't wanna; also it's outdated; Phoenix Emu doesn't actually let you launch things from command line (and is non-free and therefore evil)
@@ -57,6 +57,7 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 - Spectravideo 3x8 (svi328/svi328n): Can emulate well via MAME, just that tapes need to be booted manually. There are some demos released as a ROM though. Also I keep forgetting if it's Spectravideo or Spectravision
 - Super Casette Vision (scv/scv_pal): Only supports RAM-enhanced games (e.g. Pole Position II) via software list. If it ever works to my liking, can assume Japanese system (scv) rather than bothering with region detection (because they seem to all be Japanese carts even in Europe, except a Super Soccer cart which is dubious and might just be an alt version and it can piss off because the Japanese cart is in English anyway? Actually, according to TOSEC, all games have English text so that's cool)
 - ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
+- ZX81: See above
 
 ### May work yet but I'm confused:
 - Benessee Pocket Challenge v2: Can run this by forcing Mednafen wswan module, but I don't understand the software; no MAME driver though wswan would work there too I suppose

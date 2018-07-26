@@ -1,8 +1,9 @@
+This is also in system_info.py so I don't know why I have this wiki page here but I'm drunk so oh well
+
 Assuming MAME for all of these unless I know of any other notable emulator which I often don't (I always am looking! I want to get every system in the universe working)  
 
 Remember, this isn't to bash the hard work put in by developers of various emulators that aren't quite there yet or anything like that, it's just that they won't do for my evil purposes purposes. Yet. I like to believe that one day, every single system will be emulated perfectly.
 
-TODO: Put these in system_info anyway. They don't have to have emulators yet. It'll be fine.
 
 ### Because I'm an idiot/lazy (see emulator_info.py comments):
 - Doom

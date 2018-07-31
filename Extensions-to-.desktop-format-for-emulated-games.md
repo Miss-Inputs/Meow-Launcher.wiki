@@ -1,5 +1,7 @@
 Well, perhaps they could be for native games too! Anyway, here's what I got. It's unofficial of course, and I'm pretty sure it won't catch on. But this is what Crappy Game Launcher uses.
 
+Honestly I have a habit of not keeping this updated, so you probably want to look at the code instead anyway.
+
 # Extensions across all emulated platforms
 
 ## X-Platform
@@ -56,10 +58,17 @@ Right now, this is the English name of the language instead of that language's n
 ## X-Year
 Year that this game was released in. Could have ? or x in it if applicable (ideally should be the former to be consistent, because 19?2 or 200? makes sense for a game with an only partially known year, but 2000x doesn't make sense for a game that is _probably_ from 2000 but might not be).
 
-Hmm... maybe I should have X-Month and X-Day. But that information is less accessible.
+## X-Month
+Month that this game is released in. This is the name of the month, rather than the month number.
 
-## X-Author
-Company, or perhaps individual, that made the game. Hmm. Not sure if I should consider the developer or publisher to be the author if those are different.
+## X-Day
+Day of the month that this game is released in.
+
+## X-Publisher
+Company that published this version of the game. Could leave blank if it's just a person, but eh, whatever.
+
+## X-Developer
+Company, or perhaps individual, who actually made the game.
 
 # Mostly pointless extensions that don't really need to be there, unless you like sorting things into lots of folders:
 ## X-Main-CPU
@@ -83,13 +92,7 @@ Should be self explanatory.
 ## X-Input-Method
 Original input method of the game: "Dial", "Paddle", "Light Gun", etc.
 
-"Normal" is preferred over what MAME calls "joy": That is to say, just normal games which just have a directional input and buttons, which therefore maps sensibly to any modern control method for an emulator.
-
-TODO: Rework this to have multiple input methods, if that's relevant.
-
-Maybe I should make this a enum? Just say 'Custom' for weird edge cases? Hmm
-
-First, I need to figure out the difference between what MAME calls "dial" and what it calls "paddle". I must admit, I don't get it.
+There is also "Standard" for stuff that maps to a controller.
 
 ## X-Save-Type
 Method game uses for saving:

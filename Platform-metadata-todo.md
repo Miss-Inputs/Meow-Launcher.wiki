@@ -2,6 +2,8 @@ Considering the 5 primary food groups of game for recommended dietary intake: ro
 
 Some of this isn't really possible unless one maintains a separate database, and honestly if my life wasn't in shambles right now I probably would do something like that
 
+And of course the filename doesn't always have the thing
+
 Which I am already doing for DOS/Mac, so they can just have whatever metadata I feel is important enough
 
 - emulation_status
@@ -15,10 +17,18 @@ Which I am already doing for DOS/Mac, so they can just have whatever metadata I 
   - ScummVM, Mac/DOS
 - year
   - ScummVM
+  - Megadrive/32X with weird copyrights: e.g. Pitfall: The Mayan Adventure, Star Wars Arcade
+  - 3DS
+  - Atari 2600
+  - Wii (also WiiWare, homebrew; latter could be doable)
+  - Others, am too tired to list everything
 - month, day
-  - mame_machines, ScummVM, Mac/DOS
+  - All without year
+  - (having said that, Satellaview could get month/day from header but not year)
+  - mame_machines, Mac/DOS
 - developer
 - publisher
+  - Megadrive/32X with weird copyrights: e.g. Pitfall: The Mayan Adventure, Star Wars Arcade
 - categories
   - ScummVM, although perhaps I can assume everything is a game? But then some would be what I would call "Trials" or some would also call "Demos" or "Samplers"
 - save_type

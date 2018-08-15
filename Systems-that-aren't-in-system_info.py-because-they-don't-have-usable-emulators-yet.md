@@ -24,7 +24,7 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 - Pippin (pippin): Games won't boot on a Mac either
 - Radio 86-RK and variants (radio86/radioram/radiorom/radio16/radio4k): MAME driver exists and boots, doesn't seem to work with actually loading and running tapes
 - V.Smile (vsmile): V.Smile Baby (vsmileb) and V.Smile Pro (vsmilpro) don't work either
-- Wii U: Decaf might actually work fine, but because it requires OpenGL 4.5, for my purposes it doesn't
+- Wii U: Decaf might actually work fine, but because it requires OpenGL 4.5, for my purposes it doesn't (and therefore I wouldn't be able to verify how it would actually work out)
 - ZAPit GameWave: Not even skeleton driver, and unlikely that anyone would give a damn
 
 ### Not gonna work yet (emulation exists but is bad or perhaps that's a bit harsh and I should say "not quite there yet"):
@@ -77,7 +77,6 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 - PC-FX (pcfx): Doesn't seem to actually work in either Mednafen or MAME, am I doing it wrong?
 
 ### Decision making hmmmmmm
-- ColecoVision Adam (adam): Could do tapes, since they just load automatically (cool!)? Still a lot of waiting though, but yeah, you would in real life too. Also, I don't think I should bother using the Adam for Coleco games, though it seems to make zero difference; NonMAME claims MAME is best
 - Quake might be better off as just an individual thing (which doesn't run on toasters) since I don't have mods or mission packs anyway?
 - Commodore PET (pet2001 cbm3032 etc): Could make this work - the cbm3032 driver seems to be compatible with everything I've tried so far, and you can use -autoboot_command "run\n" to make it actually autoboot .prg stuff from the -quik slot. The problem is that you also have to put an -autoboot_delay 3 in there to make sure the program can load first before you try to run it which seems really flaky, and also if you try and use -user cb2snd to get sound you get this constant high-pitched noise and fuck that; and what if some programs actually need a different model than CBM 3032? I'd need to figure that out
 - Native Linux games: Some work well with fullscreen/gamepad (SuperTux 2, although it feels a bit laggy even on not-toaster); some do not... what's the best way to go about this?

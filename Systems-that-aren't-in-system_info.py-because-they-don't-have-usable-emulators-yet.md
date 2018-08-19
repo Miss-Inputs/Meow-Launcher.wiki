@@ -28,7 +28,6 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 - ZAPit GameWave: Not even skeleton driver, and unlikely that anyone would give a damn
 
 ### Not gonna work yet (emulation exists but is bad or perhaps that's a bit harsh and I should say "not quite there yet"):
-- 1292 APVS / Interton VC 4000 / Voltmace Database / Video Computer H-21 (1292apvs vc4000 database h21): Graphics are corrupted, bleh; NonMAME claims MAME is best
 - Atari XEGS (xegs): See rambling in autodetect_a800_region, MAME will only recognize cart type 12 (32KB) which isn't right and in case it wasn't obvious enough how much of a problem this is, some Atari 8-bit carts that are in the XEGS software list won't even run in XEGS; other Atari 8-bit emulators have usability issues
 - Dreamcast (dcjp dc dceu): MAME driver doesn't run at full speed here so I didn't get around to seeing if it works with everything (probably does not); Reicast is pretty much the only other option for Linux and isn't usable yet
 - FM Towns Marty (fmtmarty): Almost!! MAME has broken graphics for almost everything, no other emulators really known. Could use the FM Towns Not-Marty driver, which does still autoboot CDs, but then I have to potentially deal with the OS and aaaa; NonMAME claims MAME is best for FM Towns Marty (not the computer though)
@@ -64,17 +63,14 @@ Remember, this isn't to bash the hard work put in by developers of various emula
 
 ### Tapes being tapes
 - Spectravideo 3x8 (svi328/svi328n): Can emulate well via MAME, just that tapes need to be booted manually. There are some demos released as a ROM though. Also I keep forgetting if it's Spectravideo or Spectravision
-- ZX Spectrum (spectrum): Can boot tapes manually; other stuff confuses me. Other ZX emulators have magical autoboot stuff, but support for fullscreen and gamepads is poor; NonMAME claims MAME is best. Now you may be thinking: What if you just used +3 disks? Those are nice, you literally just select "loader" with your joystick and it all works fine and dandy. Or snapshots which just load the game instantly. Well that exposes the other issue with the Spectrum and why I hate it: There's no standard joystick, so games might use one or two different types, or worst of all, they might just use none when they really ought to. Not much I can do about that except make a database like I'm doing for DOS and Classic Mac games. Oh also some disks just segfault MAME for whatever reason so I'll have to see what's up with that and whether it's a MAME bug or me doing something wrong
 - ZX81: See above
 
-### May work yet but I'm confused:
-- Benessee Pocket Challenge v2: Can run this by forcing Mednafen wswan module, but I don't understand the software; no MAME driver though wswan would work there too I suppose
-- VTech Creativision (crvision wizzard): Can't seem to start any game whatsoever; NonMAME claims MAME is best
+### zzz:
+- VTech Creativision (crvision wizzard): See comments in system_info, todo merge everything
 
 ### Am I just a dickhead
 - Apple IIgs (apple2gs): Almost works, but too much stuff doesn't work, need to figure out if MAME is the issue or the dumps are. Otherwise, the floppy disks auto-boot, which is nice. There's something in MAME git about fixing a bug so wait until next MAME release (you don't want to upgrade to a git build yourself); NonMAME claims MAME is best
 - FM-7 (fm7): Same here with the stuff not working and am I just doing something wrong? Probably
-- PC-FX (pcfx): Doesn't seem to actually work in either Mednafen or MAME, am I doing it wrong?
 
 ### Decision making hmmmmmm
 - Quake might be better off as just an individual thing (which doesn't run on toasters) since I don't have mods or mission packs anyway?

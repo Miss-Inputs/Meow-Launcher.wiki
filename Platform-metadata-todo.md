@@ -57,7 +57,8 @@ Which I am already doing for DOS/Mac, so they can just have whatever metadata I 
   - SNES games with undetectable headers: homebrew and bootlegs mostly, but also HAL's Hole in One Golf and Tengai Makyou Zero so I should see what's going on there (and MACS Basic Rifle Marksmanship)
   - In the cases of Amstrad GX4000, APF-MP1000, Arcadia 2001, Astrocade, Atari 5200, C64GS, Casio PV-1000, Casio PV-2000, Channel F, Coleco Adam, ColecoVision, Entex Adventure Vision, Epoch Game Pocket Computer, Gamate, Intellivision, Mega Duck, SG-1000, Sord M5, Tomy Tutor, Vectrex, Watara Supervision, Speccy; should check if the system itself actually ever supported saving?
   - Atari 8-bit, C64, MSX, MSX2, Sharp X1, Sharp X68000, VIC-10, VIC-20 might save to floppy but might not; and some MSX2 games might save to cartridge
-  - Mega CD and Saturn should tell us, but we need a way of handling all kinds of CD image files
+  - Mega CD
+  - Saturn
   - Virtual Boy
   - GameCube, Wii
 - revision

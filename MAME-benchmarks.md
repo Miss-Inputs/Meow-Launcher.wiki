@@ -1,6 +1,6 @@
 This should help with using the skipped_source_files argument, I guess.
 
-Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab
+Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab (if you want to try that yourself, note that it took me about 13 hours to run)
 
 All speeds are from an i3-8100 @ 3.6 GHz with 8GB of RAM.
 

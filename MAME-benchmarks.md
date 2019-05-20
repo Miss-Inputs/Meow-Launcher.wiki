@@ -9,13 +9,14 @@ All tests are from MAME 0.209, which I compiled myself with these parameters:
 System 1:  
 CPU - Intel i3-8100 @ 3.6 GHz  
 OS - Ubuntu MATE 19.04  
-RAM - 8GB @ 2400 MHz  
+RAM - 8GB DDR4 @ 2400 MHz  
 Graphics - RX 570  
 
 TODO: Test with this and other things I have lying around, too:  
 CPU - Intel i7-3720QM @ 2.6 GHz  
 OS - Antergos Linux  
-
+RAM - 16 GB DDR3 @ 1600 MHz
+Graphics - Intel Ivy Bridge Mobile
 
 | System | Source file | Is arcade | Machine name | Machine fullname | Machine overall status | Machine emulation status | Min speed | Average speed | Max speed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

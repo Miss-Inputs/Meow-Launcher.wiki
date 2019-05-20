@@ -2,7 +2,7 @@ This should help with using the skipped_source_files argument, I guess. I think 
 
 Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab (if you want to try that yourself, note that it took me about 13 hours to run)
 
-The games here are selected to test every possible arcade system in the most practical and demanding way possible; so if some arcade system has multiple games but one has a long boot process and one doesn't, we go with the second one; or if a game has more action or 3D rendering going on in the attract mode, it would be more demanding to benchmark and so we go with that one.
+The games here are selected to test every possible arcade system in the most practical and demanding way possible; so if some arcade system has multiple games but one has a long boot process and one doesn't, we go with the second one; or if a game has more action or 3D rendering going on in the attract mode, it would be more demanding to benchmark and so we go with that one. We also go with games that work over games that don't or are imperfect, and games that work imperfectly over games that don't work at all, and parent sets over child sets (unless the parent sets don't work as well).
 
 All tests are from MAME 0.209, which I compiled myself with these parameters:  
 `make NOWERROR='1' OPTIMIZE='3' TOOLS='1' ARCHOPTS='-flifetime-dse=1 -mtune=native -march=native -fomit-frame-pointer' -j2`  

@@ -2,7 +2,20 @@ This should help with using the skipped_source_files argument, I guess.
 
 Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab (if you want to try that yourself, note that it took me about 13 hours to run)
 
-All speeds are from an i3-8100 @ 3.6 GHz with 8GB of RAM.
+All tests are from MAME 0.209, which I compiled myself with these parameters:
+`make NOWERROR='1' OPTIMIZE='3' TOOLS='1' ARCHOPTS='-flifetime-dse=1 -mtune=native -march=native -fomit-frame-pointer' -j2`
+(I don't even know if this is a good way to compile for optimized performance but it seemed like a good idea at the time)
+
+System 1:
+CPU - Intel i3-8100 @ 3.6 GHz
+OS - Ubuntu MATE 19.04
+RAM - 8GB @ 2400 MHz
+Graphics - RX 570
+
+TODO: Test with this and other things I have lying around, too:
+CPU - Intel i7-3720QM @ 2.6 GHz
+OS - Antergos Linux
+
 
 | System | Source file | Is arcade | Machine name | Machine fullname | Machine overall status | Machine emulation status | Min speed | Average speed | Max speed |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |

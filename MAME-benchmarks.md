@@ -21,6 +21,7 @@ RAM - 16 GB DDR3 @ 1600 MHz
 Graphics - Intel Ivy Bridge Mobile
 
 TODO: Definitely re-test this once MAME 0.210 arrives
+
 | System | Source file | Is arcade | Machine name | Machine fullname | Machine overall status | Machine emulation status | System A | System B |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Arcadia System | arsystems.cpp | True | ar_rdwr | RoadWars (Arcadia, V 2.3) | good | good | 678.54 | 374.57 |

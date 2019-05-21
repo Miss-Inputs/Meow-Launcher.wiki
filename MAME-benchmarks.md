@@ -1,6 +1,8 @@
 This should help with using the skipped_source_files argument, I guess. I think that was the idea of me doing this in the first place.
 
-Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab (if you want to try that yourself, note that it took me about 13 hours to run)
+Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab
+
+This script _could_ run the same benchmark multiple times and then average the results to be more accurate, but I didn't do that, because it would take too dang long.
 
 The games here are selected to test every possible arcade system in the most practical and demanding way possible; so if some arcade system has multiple games but one has a long boot process and one doesn't, we go with the second one; or if a game has more action or 3D rendering going on in the attract mode, it would be more demanding to benchmark and so we go with that one. We also go with games that work over games that don't or are imperfect, and games that work imperfectly over games that don't work at all, and parent sets over child sets (unless the parent sets don't work as well).
 
@@ -16,7 +18,7 @@ Graphics - RX 570
 
 System B:  
 CPU - Intel i7-3720QM @ 2.6 GHz  
-OS - Antergos Linux  
+OS - Antergos Linux + Xfce  
 RAM - 16 GB DDR3 @ 1600 MHz  
 Graphics - Intel Ivy Bridge Mobile
 

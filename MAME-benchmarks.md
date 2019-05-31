@@ -10,19 +10,27 @@ All tests are from MAME 0.209, which I compiled myself with these parameters:
 `make NOWERROR='1' OPTIMIZE='3' TOOLS='1' ARCHOPTS='-flifetime-dse=1 -mtune=native -march=native -fomit-frame-pointer' -j2`  
 (I don't even know if this is a good way to compile for optimized performance but it seemed like a good idea at the time)
 
-System A:  
+(Gonna update this with MAME 0.210 results once that's done running)
+
+System A (ASUS ROG Strix H370-F):  
 CPU - Intel i3-8100 @ 3.6 GHz  
 OS - Ubuntu MATE 19.04  
 RAM - 8GB DDR4 @ 2400 MHz  
 Graphics - RX 570  
 
-System B:  
-CPU - Intel i7-3720QM @ 2.6 GHz  
+System B (System76 Gazelle Professional):  
+CPU - Intel i7-3720QM @ 3.6 GHz  
 OS - Antergos Linux + Xfce  
 RAM - 16 GB DDR3 @ 1600 MHz  
-Graphics - Intel Ivy Bridge Mobile
+Graphics - Intel Ivy Bridge Mobile  
 
-TODO: Definitely re-test this once MAME 0.210 arrives
+System C (Toshiba NB-550D):  
+CPU - AMD C-50 @ 1 GHz  
+OS - Lubuntu 19.04  
+RAM - 4GB DDR3  
+Graphics - Integrated HD 6250  
+
+TODO: Update with System C's benchmark results
 
 | System | Source file | Is arcade | Machine name | Machine fullname | Machine overall status | Machine emulation status | System A | System B |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

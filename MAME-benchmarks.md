@@ -15,19 +15,19 @@ All tests are from MAME 0.209, which I compiled myself with these parameters:
 System A (ASUS ROG Strix H370-F):  
 CPU - Intel i3-8100 @ 3.6 GHz  
 OS - Ubuntu MATE 19.04  
-RAM - 8GB DDR4 @ 2400 MHz  
+RAM - 8GB (2x4GB) DDR4 @ 2400 MHz  
 Graphics - RX 570  
 
 System B (System76 Gazelle Professional):  
 CPU - Intel i7-3720QM @ 3.6 GHz  
 OS - Antergos Linux + Xfce  
-RAM - 16 GB DDR3 @ 1600 MHz  
+RAM - 16GB (2x8GB) DDR3 @ 1600 MHz  
 Graphics - Intel Ivy Bridge Mobile  
 
 System C (Toshiba NB-550D):  
 CPU - AMD C-50 @ 1 GHz  
 OS - Lubuntu 19.04  
-RAM - 4GB DDR3  
+RAM - 4GB (1x4GB) DDR3 @ 1066 MHz  
 Graphics - Integrated HD 6250  
 
 TODO: Update with System C's benchmark results

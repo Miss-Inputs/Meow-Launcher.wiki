@@ -2,13 +2,13 @@ This should help with using the skipped_source_files argument, I guess. I think 
 
 Generated using this: https://gist.github.com/Zowayix/95f83946c5170d0c8f2359e74c9d3dab
 
-The games here are selected to test every possible arcade system in the most practical and demanding way possible; so if some arcade system has multiple games but one has a long boot process and one doesn't, we go with the second one; or if a game has more action or 3D rendering going on in the attract mode, it would be more demanding to benchmark and so we go with that one. We also go with games that work over games that don't or are imperfect, and games that work imperfectly over games that don't work at all, and parent sets over child sets (unless the parent sets don't work as well). Well, sometimes I just benchmark what I feel like.
+The games here are selected to test every possible arcade system in the most practical and demanding way possible; so if some arcade system has multiple games but one has a long boot process and one doesn't, we go with the second one; or if a game has more action or 3D rendering going on in the attract mode, it would be more demanding to benchmark and so we go with that one. We also go with games that work over games that don't or are imperfect, and games that work imperfectly over games that don't work at all, and parent sets over child sets (unless the parent sets don't work as well). Well, sometimes I just benchmark what I feel like, or what I have.
 
 Note that the "Is arcade" column is just a quick check that the machine has coin slots (because I don't want to fill that out manually), so it may be inaccurate. The names of the arcade systems might also be inaccurate, I just get the info from places.
 
-All tests are from MAME 0.210, which is compiled from each system (except System C, which is incapable of compiling things itself so it was compiled by System B but with -mtune=btver1 -march=btver1) with these parameters:  
+All tests are from MAME 0.210, which is self-compiled with these parameters:  
 `make NOWERROR='1' OPTIMIZE='3' TOOLS='1' ARCHOPTS='-flifetime-dse=1 -mtune=native -march=native -fomit-frame-pointer' -j2`  
-(I don't even know if this is a good way to compile for optimized performance but it seemed like a good idea at the time)
+(I don't even know if this is a good way to compile for optimized performance but it seemed like a good idea at the time, and now I'd better keep it that way so the benchmarks stay consistent)
 
 This probably could be used to compare MAME versions, but I probably won't do that, because I like to change around the benchmark script all the time.
 
@@ -23,14 +23,6 @@ CPU - Intel i7-3720QM @ 3.6 GHz
 OS - Antergos Linux + Xfce  
 RAM - 16GB (2x8GB) DDR3 @ 1600 MHz  
 Graphics - Intel Ivy Bridge Mobile  
-
-System C (Toshiba NB-550D):  
-CPU - AMD C-50 @ 1 GHz  
-OS - Lubuntu 19.04  
-RAM - 4GB (1x4GB) DDR3 @ 1066 MHz  
-Graphics - Integrated HD 6250  
-
-TODO: Update with System C's benchmark results, once those are finally finished
 
 | System | Source file | Is arcade | Machine name | Machine fullname | Machine overall status | Machine emulation status | System A | System B |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
